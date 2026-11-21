@@ -1,0 +1,157 @@
+html {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Fugaz One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    padding: 20px 0;
+    background-color: #FFF;
+}
+
+header .links {
+    display: flex;
+    gap: 20px;
+}
+
+footer .links {
+    display: flex;
+    gap: 10px;
+}
+
+footer {
+    background-color: #000;
+    color: #FFF;
+}
+
+footer a {
+    color: #fff;
+}
+
+/* Section 1 */
+#section1 {
+    background-image: url("../images/section1.png");
+    background-size: cover;
+    padding: 50px 0 70px;
+}
+
+#section1 div:not(:first-of-type) {
+    margin-top: 5px;
+}
+
+/* Section 2 */
+#section2 .card-img {
+    max-width: 100%;
+}
+
+#section2 .card {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 100%;
+}
+
+#section2 a {
+    display: inline-block;
+    text-decoration: none;
+    border: 1px solid #2b2b2b;
+    border-radius: 6px;
+    padding: 10px 15px;
+    color: #3d3d3d;
+}
+
+/* Section 4 */
+#section4 img {
+    border: 5px solid #0f0;
+}
+
+#section4 .img-2 {
+    border-color: #FFF;
+    top: -50px;
+    right: -50px;
+    position: absolute;
+}
+
+.space-between {
+    display: flex;
+    justify-content: space-between;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.top-border {
+    border-top: 1px solid #979797;
+}
+
+.center {
+    text-align: center;
+}
+
+footer .pad {
+    padding: 10px 0;
+}
+
+.w-250 {
+    width: 250px;
+}
+
+.p-v-20 {
+    padding: 20px 0;
+}
+
+.p-v-30 {
+    padding: 30px 0;
+}
+
+.p-t-50 {
+    padding-top: 50px;
+}
+
+.p-b-40 {
+    padding-bottom: 40px;
+}
+
+.m-t-10 {
+    margin-top: 10px;
+}
+
+.font-20 {
+    font-size: 20px;
+}
+
+.font-24 {
+    font-size: 24px;
+}
+
+.font-44 {
+    font-size: 44px;
+}
+
+.font-weight-600 {
+    font-weight: 600;
+}
+
+.gap-15 {
+    gap: 15px;
+}
+
+.color-dark-light {
+    color: #575757;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+}
+
+.relative {
+    position: relative;
+}
