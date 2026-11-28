@@ -99,6 +99,21 @@ footer a {
     gap: 10px;
 }
 
+#section7 input {
+    padding: 8px 12px;
+}
+
+#section7 button {
+    background-color: #0f0;
+    border: 1px solid #0f0;
+    color: #fff;
+}
+
+#section7 button:hover {
+    background-color: #00f;
+    border: 1px solid #00f;
+}
+
 .space-between {
     display: flex;
     justify-content: space-between;
@@ -160,6 +175,10 @@ footer .pad {
     font-size: 24px;
 }
 
+.font-36 {
+    font-size: 36px;
+}
+
 .font-44 {
     font-size: 44px;
 }
@@ -207,4 +226,8 @@ footer .pad {
 
 .flex-wrap {
     flex-wrap: wrap;
+}
+
+.grow-1 {
+    flex-grow: 1
 }
